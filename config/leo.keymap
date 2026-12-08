@@ -14,7 +14,7 @@
         compatible = "zmk,keymap";
 
         default_layer {
-            // D5(Q), D6(bottom left), D7(W), D8(S), D9(A), D10(D), D4(encoder push)
+            // D5(Q), D6(bottom left), D7(W), D8(S), D9(A), D10(D), D3(encoder push)
             bindings = <
                 &kp U &type_word &kp W &kp S &kp A &kp D &kp C_MUTE
             >;

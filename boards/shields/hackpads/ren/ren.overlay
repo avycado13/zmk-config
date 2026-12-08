@@ -6,7 +6,7 @@
         wakeup-source;
 
         // Each switch connects its D pin to GND when pressed.
-        // Order: six keys on D5-D10, then the encoder push switch on D4.
+        // Order: six keys on D5-D10, then the encoder push switch on D3.
         input-gpios
             = <&xiao_d 5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             , <&xiao_d 6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
@@ -14,7 +14,7 @@
             , <&xiao_d 8 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             , <&xiao_d 9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             , <&xiao_d 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&xiao_d 4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&xiao_d 3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             ;
     };
 };
@@ -24,7 +24,8 @@
 };
 
 &encoder0 {
-    a-gpios = <&xiao_d 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
-    b-gpios = <&xiao_d 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    // Schematic: encoder A = D4, B = D2, common = GND; push switch = D3.
+    a-gpios = <&xiao_d 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+    b-gpios = <&xiao_d 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
     status = "okay";
 };
