@@ -1,1 +1,2 @@
 rsource "cole/Kconfig.defconfig"
+rsource "ren/Kconfig.defconfig"

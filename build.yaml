@@ -13,6 +13,16 @@ include:
    snippet: studio-rpc-usb-uart
    cmake-args: -DCONFIG_ZMK_STUDIO=y
    artifact-name: cole
+ - board: seeeduino_xiao_rp2040
+   shield: ren
+   snippet: studio-rpc-usb-uart
+   cmake-args: -DCONFIG_ZMK_STUDIO=y -DKEYMAP_FILE=${PWD}/config/ren.keymap
+   artifact-name: ren
+ - board: seeeduino_xiao_rp2040
+   shield: ren
+   snippet: studio-rpc-usb-uart
+   cmake-args: -DCONFIG_ZMK_STUDIO=y -DKEYMAP_FILE=${PWD}/config/leo.keymap
+   artifact-name: leo
 #   - board: bdn9_rev2
 #   - board: nice_nano
 #     shield: reviung41

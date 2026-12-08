@@ -1,0 +1,6 @@
+if SHIELD_REN
+
+config ZMK_KEYBOARD_NAME
+    default "ren"
+
+endif

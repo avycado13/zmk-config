@@ -1,0 +1,19 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    physical_layout_ren: physical_layout_ren {
+        compatible = "zmk,physical-layout";
+        display-name = "ren";
+        // PCB order by GPIO: Q, bottom-left, W, S, A, D, encoder push.
+        // The encoder sits left of Q; the bottom-left key is left of A.
+        keys
+            = <&key_physical_attrs 100 100 200   0 0 200   0>
+            , <&key_physical_attrs 100 100   0 200 0   0 200>
+            , <&key_physical_attrs 100 100 300 100 0 300 100>
+            , <&key_physical_attrs 100 100 300 200 0 300 200>
+            , <&key_physical_attrs 100 100 200 200 0 200 200>
+            , <&key_physical_attrs 100 100 400 200 0 400 200>
+            , <&key_physical_attrs 100 100 100   0 0 100   0>
+            ;
+    };
+};
