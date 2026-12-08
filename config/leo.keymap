@@ -2,15 +2,33 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    macros {
+        type_word: type_word {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&macro_tap &kp LS(F) &kp LS(U) &kp LS(C) &kp LS(K)>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
         default_layer {
             // D5(Q), D6(bottom left), D7(W), D8(S), D9(A), D10(D), D4(encoder push)
             bindings = <
-                &kp Q &kp LSHFT &kp W &kp S &kp A &kp D &kp C_MUTE
+                &kp U &type_abcd &kp W &kp S &kp A &kp D &kp C_MUTE
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+        };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        unlock_studio {
+            timeout-ms = <200>;
+            key-positions = <2 3 4 5>; // W, S, A, D
+            bindings = <&studio_unlock>;
         };
     };
 };

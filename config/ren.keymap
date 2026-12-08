@@ -13,4 +13,14 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
     };
+
+    combos {
+        compatible = "zmk,combos";
+
+        unlock_studio {
+            timeout-ms = <200>;
+            key-positions = <2 3 4 5>; // W, S, A, D
+            bindings = <&studio_unlock>;
+        };
+    };
 };
